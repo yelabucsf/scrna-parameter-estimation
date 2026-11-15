@@ -25,6 +25,7 @@ keeping the same public analysis functions.
    basic
    designs
    correlations
+   programs
    eqtl
    gpu
 

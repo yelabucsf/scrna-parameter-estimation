@@ -14,6 +14,7 @@ from .main import (
     get_corr_matrix, 
     get_groups)
 from .wrappers import run_eqtl, binary_test_1d, binary_test_2d
+from .program import ht_program_correlation
 
 __all__ = [
     'setup_memento',
@@ -33,4 +34,5 @@ __all__ = [
     'run_eqtl',
     'binary_test_1d',
     'binary_test_2d',
+    'ht_program_correlation',
 ]

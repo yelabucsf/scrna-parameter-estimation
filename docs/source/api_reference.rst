@@ -24,6 +24,13 @@ Hypothesis testing
 .. autofunction:: memento.main.get_1d_ht_result
 .. autofunction:: memento.main.get_2d_ht_result
 
+Gene programs
+-------------
+
+See :doc:`programs`.
+
+.. autofunction:: memento.program.ht_program_correlation
+
 Other CPU analysis functions
 ----------------------------
 

@@ -4,6 +4,11 @@ Release notes
 0.1.3 development
 -----------------
 
+* ``ht_program_correlation``: noise-corrected coupling between target genes and
+  linear gene programs, pooled within groups, with a replicate (donor)
+  bootstrap, an optional within-group cell bootstrap, contrasts between
+  conditions and a matched-gene background. NumPy and CUDA backends.
+
 * Optional GPU bootstrap and regression for differential mean, variability, and
   correlation, using the existing analysis functions with ``backend="gpu"``.
   Default installation and CPU execution do not require PyTorch.
